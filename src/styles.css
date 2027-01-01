@@ -52,6 +52,14 @@ nav a:hover { text-decoration: underline; }
 .mark { margin-right: auto; font-size: 1.125rem; }
 .lead { margin-top: 18px; max-width: 34rem; color: var(--soft); font-size: 1.1875rem; }
 
+/* Under construction note: a loading bar stuck on its ninth cell */
+.wip { display: grid; gap: 12px; max-width: 30rem; padding: 16px; border: 1px solid var(--line); }
+.bar { display: grid; grid-template-columns: repeat(13, 1fr); gap: 3px; max-width: 260px; }
+.bar i { aspect-ratio: 1; background: var(--line); }
+.bar .done { background: var(--blue); }
+.bar .stuck { background: var(--blue); animation: stuck 1.4s steps(2, jump-none) infinite; }
+@keyframes stuck { to { background: var(--line); } }
+
 .display { background: var(--blue); padding: 28px var(--gutter); display: grid; justify-items: center; align-content: center; gap: 22px; }
 .display .grid { width: min(100%, 300px); }
 .picker { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; }
@@ -122,4 +130,5 @@ footer h2 { max-width: 20ch; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
   .grid i { transition: none; }
+  .bar .stuck { animation: none; }
 }

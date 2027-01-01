@@ -53,6 +53,17 @@ export default function App() {
             <a href="#background">Background</a>
             <a href="#contact">Contact</a>
           </nav>
+          {me.underConstruction && (
+            <div className="wip">
+              {/* A loading bar that never gets there, drawn with the same cells as the pictures. */}
+              <div className="bar" aria-hidden="true">
+                {Array.from({ length: 13 }, (_, i) => (
+                  <i key={i} className={i < 8 ? 'done' : i === 8 ? 'stuck' : undefined} />
+                ))}
+              </div>
+              <p>{me.underConstruction}</p>
+            </div>
+          )}
           <div>
             <h1>{me.name} is a full stack developer in Lagos.</h1>
             <p className="lead">

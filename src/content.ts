@@ -7,9 +7,11 @@ export const me = {
   name: 'Tolu Ogungbemi',
   github: 'https://github.com/dav3exe',
   // Leave these empty to hide them. A dead contact link is worse than none.
-  email: '',
-  linkedin: '',
-  cv: '', // e.g. '/tolu-ogungbemi-cv.pdf', with the file in /public
+  email: 'dav3onchain@gmail.com',
+  linkedin: 'https://www.linkedin.com/in/tolulope-ogungbemi/',
+  cv: '/tolulope-ogungbemi-cv.pdf', // the file is in /public
+  // Empty this once the site is finished, and the note disappears.
+  underConstruction: 'This site is still under construction. I’ve been too busy building everything below to finish it.',
 }
 
 export type Project = {
@@ -39,6 +41,35 @@ export const projects: Project[] = [
       { label: 'Visit Job Gateway', href: 'https://jobgateway.dav3exe.dev' },
       { label: 'Read the code', href: 'https://github.com/dav3exe/job-gateway' },
     ],
+  },
+  {
+    name: 'start.ng',
+    glyph: 'gamepad',
+    what: 'A platform where people play web games and publish their own, each on its own start.ng address.',
+    role: 'Software engineer and repository maintainer, leading the team',
+    did: [
+      'Built the server-rendered homepage and game pages so search engines can read them, plus tournaments and leaderboards.',
+      'Set up CI and security checks on the frontend and backend, and review and merge the team’s pull requests.',
+      'Made The Hooded Swordsman, a 3D combat game in three.js.',
+    ],
+    stack: 'TypeScript, Python, FastAPI, PostgreSQL, Docker, Cloudflare',
+    links: [
+      { label: 'Visit start.ng', href: 'https://start.ng' },
+      { label: 'Read the game’s code', href: 'https://github.com/dav3exe/the-hooded-swordsman' },
+    ],
+  },
+  {
+    name: 'Ziki',
+    glyph: 'robot',
+    what: 'An issue tracker where AI agents find, fix and review work.',
+    role: 'Software engineer on Ziki and Ziki Security',
+    did: [
+      'Merged 28 pull requests into Ziki.',
+      'Built Scan again for Ziki Security, a paid rescan where AI agents recheck every earlier finding and look for new ones.',
+      'Built the security chat on each scan page.',
+    ],
+    stack: 'Next.js, TypeScript, Prisma, PostgreSQL',
+    links: [{ label: 'Visit Ziki', href: 'https://ziki.dev' }],
   },
   {
     name: 'SuperTracker',
